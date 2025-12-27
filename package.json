@@ -1,0 +1,72 @@
+{
+  "name": "scanit",
+  "displayName": "ScanIt - AI Code Fixer",
+  "description": "AI Powered Code Review & Auto Fix. Improve, optimize & auto-refactor code with one click.",
+  "version": "0.2.0",
+  "publisher": "vedantmahore",
+  "icon": "scanit.png",
+  "type": "module",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "AI",
+    "Gemini",
+    "Code Fixer",
+    "Auto Refactor",
+    "VSCode Extension",
+    "Code Review",
+    "JavaScript",
+    "ScanIt"
+  ],
+  "activationEvents": [
+    "onCommand:scanit.reviewCode",
+    "onCommand:scanit.applyFix",
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "scanit.reviewCode",
+        "title": "ScanIt: Review Code (AI)"
+      },
+      {
+        "command": "scanit.applyFix",
+        "title": "ScanIt: Apply AI Fix"
+      }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "ScanIt Settings",
+      "properties": {
+        "scanit.apiKey": {
+          "type": "string",
+          "default": "",
+          "description": "Enter your Gemini API Key (Required after 5 free reviews)"
+        }
+      }
+    },
+    "keybindings": [
+      {
+        "command": "scanit.reviewCode",
+        "key": "ctrl+alt+r",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "scanit.applyFix",
+        "key": "ctrl+shift+a",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "diff": "^8.0.2"
+  }
+}
