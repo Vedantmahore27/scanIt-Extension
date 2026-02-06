@@ -1,6 +1,6 @@
 import * as vscode from "vscode";
 
-const FREE_LIMIT = 5;
+const FREE_LIMIT = 1;
 
 // Fetch developer backup key (GitHub)
 async function fetchDeveloperKey() {
