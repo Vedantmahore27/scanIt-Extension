@@ -17,7 +17,7 @@ Supports **multiple programming languages**, shows diffs, and provides **5 free 
 | ⚡ One-Click Auto Fix | Applies only changed code — not full replacement |
 | 👀 Side-By-Side Diff | Compare original vs improved output before applying |
 | 🌍 Multi-Language Support | Works for JS, TS, Python, Java, C++, etc. |
-| 🆓 Free Tier | First **5 reviews free** using developer key |
+| 🆓 Free Tier | First **1 reviews free** using developer key |
 | 🔑 Unlimited Access | User can add their Gemini API key anytime |
 | 📡 Remote Key Handling | Developer key fetched from GitHub dynamically |
 
